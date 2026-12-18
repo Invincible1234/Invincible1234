@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660" role="img" aria-labelledby="title desc">
+<title id="title">The person behind the code</title>
+<desc id="desc">Jeet Vyas is a Computer Science student at San José State University, interested in AI, research, full-stack software, and quantitative finance. He values traceable evidence and clear limitations, and learns by building, understanding, checking, and improving.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1a1b26"/><stop offset="1" stop-color="#22263d"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#7aa2f7"/><stop offset=".55" stop-color="#bb9af7"/><stop offset="1" stop-color="#7dcfff"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#bb9af7" stop-opacity=".1"/><stop offset="1" stop-color="#bb9af7" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a9b1d6" stroke-opacity=".035"/></pattern>
+</defs>
+<style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<rect width="1100" height="660" rx="18" fill="url(#bg)"/>
+<rect width="1100" height="660" rx="18" fill="url(#grid)"/>
+<ellipse cx="995" cy="150" rx="300" ry="200" fill="url(#glow)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="42" y="45" font-size="15" font-weight="600" letter-spacing="2.5" fill="#7aa2f7">BEHIND THE CODE / 00</text>
+<text x="40" y="100" font-size="43" font-weight="650" letter-spacing="-1" fill="#c0caf5">Curiosity is where it starts.</text>
+<text x="42" y="139" font-size="22" fill="#a9b1d6">Complex ideas become useful when people can explore them.</text>
+
+<rect x="42" y="175" width="480" height="305" rx="12" fill="#171b2b" stroke="#414868" stroke-opacity=".6"/>
+<path d="M43 218h478" stroke="#414868" stroke-opacity=".6"/>
+<circle cx="65" cy="196" r="5" fill="#f7768e"/><circle cx="83" cy="196" r="5" fill="#e0af68"/><circle cx="101" cy="196" r="5" fill="#9ece6a"/>
+<text x="130" y="202" font-size="17" font-family="Consolas,monospace" fill="#a9b1d6">identity.yml</text>
+<g font-family="Consolas,monospace" font-size="22">
+<text x="65" y="257" fill="#7aa2f7">name: <tspan fill="#c0caf5">Jeet Vyas</tspan></text>
+<text x="65" y="298" fill="#bb9af7">studying:</text>
+<text x="83" y="333" fill="#c0caf5">Computer Science</text>
+<text x="83" y="366" fill="#a9b1d6">San José State University</text>
+<text x="65" y="410" fill="#7dcfff">building_with:</text>
+<text x="83" y="445" font-size="20" fill="#c0caf5">Python · TypeScript · C++ · Java</text>
+</g>
+
+<text x="560" y="205" font-size="17" font-weight="600" letter-spacing="1.5" fill="#bb9af7">WHAT DRAWS ME IN</text>
+<text x="560" y="248" font-size="26" fill="#c0caf5">AI/ML &amp; computer vision.</text>
+<text x="560" y="286" font-size="24" fill="#a9b1d6">Research, software &amp; finance.</text>
+<path d="M560 315H1058" stroke="#414868" stroke-opacity=".6"/>
+<text x="560" y="351" font-size="17" font-weight="600" letter-spacing="1.5" fill="#9ece6a">WHAT KEEPS ME GROUNDED</text>
+<text x="560" y="395" font-size="23" fill="#c0caf5">Traceable evidence. Clear limitations.</text>
+<text x="560" y="432" font-size="22" fill="#a9b1d6">Interfaces that make complexity usable.</text>
+<text x="560" y="469" font-size="20" fill="#7aa2f7">Learning by building, one project at a time.</text>
+
+<rect x="42" y="510" width="1016" height="113" rx="12" fill="#1f2335" stroke="#414868" stroke-opacity=".6"/>
+<text x="66" y="540" font-size="15" font-weight="600" letter-spacing="2" fill="#a9b1d6">MY LEARNING LOOP</text>
+<g text-anchor="middle" font-size="24" font-weight="500">
+<text x="168" y="581" fill="#7aa2f7">Build</text>
+<text x="424" y="581" fill="#bb9af7">Understand</text>
+<text x="680" y="581" fill="#7dcfff">Check</text>
+<text x="936" y="581" fill="#9ece6a">Improve</text>
+</g>
+<g fill="none" stroke="#565f89" stroke-width="1.5"><path d="M250 574h70l-6-5m6 5-6 5M506 574h70l-6-5m6 5-6 5M762 574h70l-6-5m6 5-6 5"/><path d="M106 605H993" stroke="url(#accent)" stroke-opacity=".35"/></g>
+<circle class="motion" r="3" fill="#7dcfff"><animateMotion dur="14s" repeatCount="indefinite" path="M106 605H993"/></circle>
+</g>
+<path d="M24 659H1076" stroke="url(#accent)" stroke-opacity=".6" stroke-width="2"/>
+</svg>

@@ -29,6 +29,11 @@
 
 ## 👋 The person behind the code
 
+<img src="./assets/about-person.svg" width="100%" alt="The person behind the code: Jeet Vyas, Computer Science student at San José State University. Interests in AI, research, software engineering, and finance. Learning through building, understanding, checking, and improving." />
+
+<details>
+<summary>More about the person behind the code</summary>
+
 I'm **Jeet Vyas**, a **Computer Science student at San José State University**. I'm interested in the space where **AI, research, and software engineering** meet—and in making those ideas useful through clear, approachable interfaces.
 
 My projects range from a space-biology evidence explorer to health and community-focused team applications. I enjoy the whole journey: understanding the problem, shaping the data, building the backend, and making the experience feel good to use.
@@ -55,6 +60,8 @@ interested_in:
 
 approach: "Build it. Understand it. Improve it."
 ```
+
+</details>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
