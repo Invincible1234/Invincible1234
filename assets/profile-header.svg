@@ -4,6 +4,41 @@
 <rect width="1400" height="480" rx="22" fill="url(#bg)"/><rect width="1400" height="480" rx="22" fill="url(#grid)"/><ellipse cx="1160" cy="210" rx="360" ry="300" fill="url(#glow)"/>
 <path d="M0 477H1400" stroke="url(#accent)" stroke-width="6"/><path d="M70 65h38" stroke="#7aa2f7" stroke-width="3"/>
 <g font-family="Segoe UI,Arial,sans-serif"><text x="125" y="70" font-size="13" fill="#a9b1d6" letter-spacing="3">INVINCIBLE1234 / ALWAYS BUILDING</text><text x="66" y="210" font-size="106" font-weight="750" letter-spacing="-5" fill="#c0caf5">JEET VYAS<tspan fill="#bb9af7">.</tspan></text><text x="73" y="268" font-size="27" fill="#a9b1d6">Complex ideas. Clear interfaces. Useful software.</text><text x="74" y="322" font-size="17" fill="#7aa2f7">Computer Science @ San José State University</text><g font-size="12" letter-spacing="2"><rect x="72" y="372" width="164" height="34" rx="17" fill="#7aa2f7" fill-opacity=".1" stroke="#7aa2f7" stroke-opacity=".3"/><text x="95" y="394" fill="#7aa2f7">SOFTWARE DEV</text><rect x="250" y="372" width="130" height="34" rx="17" fill="#bb9af7" fill-opacity=".1" stroke="#bb9af7" stroke-opacity=".3"/><text x="278" y="394" fill="#bb9af7">AI / ML</text><rect x="394" y="372" width="145" height="34" rx="17" fill="#7dcfff" fill-opacity=".08" stroke="#7dcfff" stroke-opacity=".3"/><text x="418" y="394" fill="#7dcfff">RESEARCH</text></g></g>
-<g transform="translate(1110 227)" fill="none"><circle r="126" stroke="#7aa2f7" stroke-opacity=".16"/><circle r="172" stroke="#7aa2f7" stroke-opacity=".09" stroke-dasharray="3 12"/><ellipse rx="163" ry="61" transform="rotate(-35)" stroke="#7aa2f7" stroke-opacity=".65" stroke-width="1.5"/><ellipse rx="163" ry="61" transform="rotate(35)" stroke="#bb9af7" stroke-opacity=".65" stroke-width="1.5"/><ellipse rx="163" ry="61" transform="rotate(90)" stroke="#7dcfff" stroke-opacity=".4" stroke-width="1.5"/><circle r="19" fill="#bb9af7"/><circle r="31" stroke="#bb9af7" stroke-opacity=".18" stroke-width="10"/><circle cx="124" cy="-99" r="7" fill="#7aa2f7"/><circle cx="-122" cy="-98" r="5" fill="#9ece6a"/><circle cy="162" r="6" fill="#7dcfff"/><path d="M-25 0H25M0-25V25" stroke="#c0caf5" stroke-opacity=".2"/></g>
-<g fill="#a9b1d6"><circle cx="866" cy="72" r="2" opacity=".6"/><circle cx="1290" cy="91" r="2" opacity=".6"/><circle cx="873" cy="370" r="2"/><circle cx="1300" cy="400" r="1.5"/><circle cx="998" cy="50" r="1.5"/><circle cx="804" cy="230" r="1.5"/><circle cx="1339" cy="250" r="2"/></g>
+<style>
+.still{display:none}
+@media(prefers-reduced-motion:reduce){.motion{display:none}.still{display:inline}}
+</style>
+<g transform="translate(1110 227)" fill="none">
+  <circle r="126" stroke="#7aa2f7" stroke-opacity=".16"/>
+  <g class="motion"><circle r="172" stroke="#7aa2f7" stroke-opacity=".2" stroke-dasharray="3 12"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="70s" repeatCount="indefinite"/></g>
+  <g class="still"><circle r="172" stroke="#7aa2f7" stroke-opacity=".2" stroke-dasharray="3 12"/></g>
+  <ellipse rx="163" ry="61" transform="rotate(-35)" stroke="#7aa2f7" stroke-opacity=".65" stroke-width="1.5"/>
+  <ellipse rx="163" ry="61" transform="rotate(35)" stroke="#bb9af7" stroke-opacity=".65" stroke-width="1.5"/>
+  <ellipse rx="163" ry="61" transform="rotate(90)" stroke="#7dcfff" stroke-opacity=".4" stroke-width="1.5"/>
+  <circle r="19" fill="#bb9af7"/>
+  <circle r="31" stroke="#bb9af7" stroke-opacity=".18" stroke-width="10"/>
+  <circle class="motion" r="25" fill="#bb9af7" fill-opacity=".12"><animate attributeName="r" values="23;40;23" dur="4s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values=".18;.025;.18" dur="4s" repeatCount="indefinite"/></circle>
+  <g class="motion" transform="rotate(-35)">
+    <circle r="14" fill="#7aa2f7" fill-opacity=".1"><animateMotion dur="6s" begin="-1s" repeatCount="indefinite" path="M163 0 A163 61 0 1 1 -163 0 A163 61 0 1 1 163 0"/></circle>
+    <circle r="7" fill="#7aa2f7"><animateMotion dur="6s" begin="-1s" repeatCount="indefinite" path="M163 0 A163 61 0 1 1 -163 0 A163 61 0 1 1 163 0"/></circle>
+  </g>
+  <g class="motion" transform="rotate(35)">
+    <circle r="12" fill="#9ece6a" fill-opacity=".1"><animateMotion dur="8s" begin="-4s" repeatCount="indefinite" path="M163 0 A163 61 0 1 1 -163 0 A163 61 0 1 1 163 0"/></circle>
+    <circle r="5" fill="#9ece6a"><animateMotion dur="8s" begin="-4s" repeatCount="indefinite" path="M163 0 A163 61 0 1 1 -163 0 A163 61 0 1 1 163 0"/></circle>
+  </g>
+  <g class="motion" transform="rotate(90)">
+    <circle r="13" fill="#7dcfff" fill-opacity=".1"><animateMotion dur="7s" begin="-2s" repeatCount="indefinite" path="M163 0 A163 61 0 1 1 -163 0 A163 61 0 1 1 163 0"/></circle>
+    <circle r="6" fill="#7dcfff"><animateMotion dur="7s" begin="-2s" repeatCount="indefinite" path="M163 0 A163 61 0 1 1 -163 0 A163 61 0 1 1 163 0"/></circle>
+  </g>
+  <g class="still"><circle cx="124" cy="-99" r="7" fill="#7aa2f7"/><circle cx="-122" cy="-98" r="5" fill="#9ece6a"/><circle cy="162" r="6" fill="#7dcfff"/></g>
+  <path d="M-25 0H25M0-25V25" stroke="#c0caf5" stroke-opacity=".2"/>
+</g>
+<g fill="#a9b1d6">
+  <circle cx="866" cy="72" r="2" opacity=".6"/><circle cx="1290" cy="91" r="2" opacity=".6"/><circle cx="873" cy="370" r="2"/><circle cx="1300" cy="400" r="1.5"/><circle cx="998" cy="50" r="1.5"/><circle cx="804" cy="230" r="1.5"/><circle cx="1339" cy="250" r="2"/>
+</g>
+<g class="motion" fill="#c0caf5">
+  <circle cx="866" cy="72" r="3"><animate attributeName="opacity" values=".1;.9;.1" dur="5s" repeatCount="indefinite"/></circle>
+  <circle cx="1290" cy="91" r="3"><animate attributeName="opacity" values=".1;.9;.1" dur="7s" begin="-2s" repeatCount="indefinite"/></circle>
+  <circle cx="873" cy="370" r="3"><animate attributeName="opacity" values=".1;.9;.1" dur="6s" begin="-3s" repeatCount="indefinite"/></circle>
+</g>
 </svg>

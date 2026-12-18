@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" width="100%" alt="Jeet Vyas — Complex ideas. Clear interfaces. Useful software. Computer Science at San José State University." />
+<img src="./assets/profile-header.svg?v=orbital-motion" width="100%" alt="Jeet Vyas — Complex ideas. Clear interfaces. Useful software. Computer Science at San José State University." />
 
 <br />
 
@@ -252,6 +252,18 @@ FINANCE & DATA
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📊 The GitHub side of things
+
+### 🐍 A year of contributions, one bite at a time
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Invincible1234/Invincible1234/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Invincible1234/Invincible1234/output/github-contribution-grid-snake.svg" />
+    <img alt="An animated snake eating Jeet's GitHub contribution grid" src="https://raw.githubusercontent.com/Invincible1234/Invincible1234/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center"><sub>My GitHub contribution calendar, reimagined as a snake animation · refreshed daily with <a href="https://github.com/Platane/snk">snk</a>.</sub></p>
 
 <div align="center">
 
