@@ -208,6 +208,11 @@ A Hack for Humanity team project bringing food-assistance discovery and provider
 
 ### The engineering behind the interface
 
+<img src="./assets/engineering-notes.svg" width="100%" alt="Engineering notes: algorithms and data structures, backend development, full-stack applications, AI applications, and research tooling. Detailed notes are available below." />
+
+<details>
+<summary>Read the engineering notes</summary>
+
 | Focus | What I enjoy working on |
 | :--- | :--- |
 | **Algorithms & data structures** | Choosing useful representations, reasoning through edge cases, and improving solutions. |
@@ -216,9 +221,16 @@ A Hack for Humanity team project bringing food-assistance discovery and provider
 | **AI applications** | Working with model integrations, evidence, evaluation, and human review. |
 | **Research tooling** | Making source data, saved results, and limitations easier to inspect. |
 
+</details>
+
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🧭 Where curiosity takes me next
+
+<img src="./assets/curiosity-paths.svg" width="100%" alt="Learning trajectories: AI and research, software engineering, and finance and data. These are interests and learning directions. Detailed topics are available below." />
+
+<details>
+<summary>Explore the learning directions</summary>
 
 These are **interests and learning directions**—the problems I want to understand more deeply.
 
@@ -242,12 +254,21 @@ FINANCE & DATA
 └── Turning data into useful questions
 ```
 
+</details>
+
 ### What I'm building toward
+
+<img src="./assets/building-toward.svg" width="100%" alt="My north star: useful AI applications, stronger engineering foundations, thoughtful full-stack experiences, and collaboration. The goals are written out below." />
+
+<details>
+<summary>Read the goals behind the direction</summary>
 
 - **Useful AI applications:** tools whose behavior and limitations people can understand.
 - **Stronger engineering foundations:** better algorithms, clearer architecture, and more reliable implementations.
 - **Thoughtful full-stack experiences:** interfaces that help people navigate complex information.
 - **Collaboration:** learning from teammates and contributing to projects with a concrete purpose.
+
+</details>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -277,6 +298,8 @@ FINANCE & DATA
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🤝 Let's build something
+
+<img src="./assets/connect-card.svg" width="100%" alt="Good ideas deserve good company. Open to internships and collaboration in AI applications, research tooling, and full-stack software engineering." />
 
 I'm open to **internships, collaborations, and projects** at the intersection of AI applications, research tooling, and full-stack software engineering.
 
