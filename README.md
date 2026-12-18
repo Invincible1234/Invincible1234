@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg?v=orbital-motion" width="100%" alt="Jeet Vyas — Complex ideas. Clear interfaces. Useful software. Computer Science at San José State University." />
+<img src="./assets/profile-header.svg?v=readable-labels" width="100%" alt="Jeet Vyas — Complex ideas. Clear interfaces. Useful software. Computer Science at San José State University." />
 
 <br />
 
