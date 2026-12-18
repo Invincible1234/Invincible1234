@@ -73,21 +73,21 @@ A mix of personal work and team projects. Follow the repositories for the code, 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Invincible1234/zerog"><img src="./assets/project-zerog.svg" width="100%" alt="ZEROg / Zex — Follow the evidence. Research and space biology." /></a>
+<a href="https://github.com/Invincible1234/zerog"><img src="./assets/project-zerog.svg?v=matching-cards" width="100%" alt="ZEROg / Zex — Follow the evidence. Research and space biology." /></a>
 
 ### ZEROg / Zex
-**A research observatory for exploring space-biology evidence.**
+**A space-biology research evidence explorer.**
 
-A demo that makes saved NASA OSDR research data and Helix critic evaluations easier to inspect.
+Explore NASA OSDR tables and saved Helix evaluations. This demo makes no live model calls.
 
-- Search original differential-expression tables.
-- Explore an interactive research evidence graph.
-- Play back saved evaluations and follow their source records.
-- Keep statistics, critic judgments, and replication records distinct.
+- Search original expression tables.
+- Explore connected research evidence.
+- Replay saved critic evaluations.
+- Inspect sources and replication records.
 
 **Stack:** Next.js · React · TypeScript · Tailwind CSS
 
-<sub>Personal project · Saved-data demo · No live model calls</sub>
+<sub>Personal project · Saved-data demo</sub>
 
 <br /><br />
 
@@ -96,21 +96,21 @@ A demo that makes saved NASA OSDR research data and Helix critic evaluations eas
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/CMomentumAI/MomentumFinal-jh"><img src="./assets/project-momentum.svg" width="100%" alt="Momentum — After the appointment. Health and AI visit assistance." /></a>
+<a href="https://github.com/CMomentumAI/MomentumFinal-jh"><img src="./assets/project-momentum.svg?v=matching-cards" width="100%" alt="Momentum — After the appointment. Health and AI visit assistance." /></a>
 
 ### Momentum
-**A patient dashboard and AI visit assistant.**
+**A patient dashboard with AI visit assistance.**
 
-A team application for carrying the useful details of a doctor's appointment into what happens afterward.
+A team application that turns appointment details into summaries and useful next steps.
 
-- Organize appointment history and visit summaries.
+- Browse visit history and summaries.
 - Track medications and follow-up tasks.
-- Ask questions using visit context and citations.
-- Listen to summaries through text-to-speech.
+- Ask questions with contextual citations.
+- Listen through text-to-speech.
 
 **Stack:** Next.js · React · TypeScript · Perplexity · ElevenLabs
 
-<sub>Team project · Patient dashboard & visit workflows</sub>
+<sub>Team project · Patient visit workflows</sub>
 
 <br /><br />
 
@@ -170,12 +170,21 @@ A Hack for Humanity team project bringing food-assistance discovery and provider
 
 ### 🔬 Research experiments & earlier work
 
-| Project | What you'll find |
-| :--- | :--- |
-| **[Helix / Coreweave_LangChain](https://github.com/Invincible1234/Coreweave_LangChain)** | A research-loop fork exploring dataset-grounded findings, critic rulebooks, and holdout evaluation. Saved outputs underpin ZEROg. Forked from [sharif-alqaabi/Coreweave](https://github.com/sharif-alqaabi/Coreweave). |
-| **[Netflix hashing project](https://github.com/Invincible1234/Netlix-Hash-C-)** | A C++ project focused on hashing. |
-| **[LeetCode submissions](https://github.com/Invincible1234/LeetCode-Submissions)** | Algorithm and data-structure practice across coding problems. |
-| **[Shotformer fork](https://github.com/Invincible1234/level_changes)** | A Python platformer forked from [Asianpersuasion103/Shotformer](https://github.com/Asianpersuasion103/Shotformer). |
+Research workflows and data structures: two complementary threads from earlier experiments.
+
+<a href="https://github.com/Invincible1234/Coreweave_LangChain"><img src="./assets/research-helix.svg" width="100%" alt="Helix — a research-loop fork exploring dataset-grounded findings, critic rulebooks, and holdout evaluation. Saved outputs underpin ZEROg. View the Python research workflow on GitHub." /></a>
+
+<p><sub>Research fork · Upstream project: <a href="https://github.com/sharif-alqaabi/Coreweave">sharif-alqaabi/Coreweave</a></sub></p>
+
+<a href="https://github.com/Invincible1234/Netlix-Hash-C-"><img src="./assets/research-catalog.svg" width="100%" alt="Movie Catalog Lookup — an earlier C++ project implementing polynomial hashing, separate chaining for collisions, and title lookup with comparison counts. View the code on GitHub." /></a>
+
+<details>
+<summary>Project notes & repository links</summary>
+
+- **[Helix / Coreweave_LangChain](https://github.com/Invincible1234/Coreweave_LangChain):** a fork of [sharif-alqaabi/Coreweave](https://github.com/sharif-alqaabi/Coreweave). The research workflow explores dataset-grounded findings, critic rulebooks, and holdout evaluation. Saved outputs from this work underpin ZEROg.
+- **[Movie Catalog Lookup](https://github.com/Invincible1234/Netlix-Hash-C-):** an earlier C++ data-structures experiment with a custom polynomial hash function, linked-list collision chains, file-based record loading, and title lookups that report comparison counts.
+
+</details>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
