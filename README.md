@@ -71,6 +71,10 @@ A mix of personal work and team projects. Follow the repositories for the code, 
 
 <table>
 <tr>
+<th width="50%">Research &amp; discovery</th>
+<th width="50%">Health &amp; daily life</th>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/Invincible1234/zerog"><img src="./assets/project-zerog.svg?v=matching-cards" width="100%" alt="ZEROg / Zex — Follow the evidence. Research and space biology." /></a>
@@ -117,6 +121,10 @@ A team application that turns appointment details into summaries and useful next
 <a href="https://github.com/CMomentumAI/MomentumFinal-jh"><img src="https://img.shields.io/badge/Explore_Momentum-bb9af7?style=for-the-badge&logo=github&logoColor=1a1b26" alt="Explore Momentum on GitHub" /></a>
 
 </td>
+</tr>
+<tr>
+<th>Human review &amp; investigation</th>
+<th>Community &amp; food access</th>
 </tr>
 <tr>
 <td width="50%" valign="top">
